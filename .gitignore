@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+*.keras
+*.h5
+pollution.csv
+data/
+*.tar.gz
